@@ -1,0 +1,17 @@
+{
+  "name": "PawMatch",
+  "short_name": "PawMatch",
+  "description": "Find the pet that fits your life: match scores, a shortlist and visit booking, even offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#c2410c",
+  "background_color": "#fbf6f0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
