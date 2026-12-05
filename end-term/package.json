@@ -11,7 +11,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist -e end-term --add"
+    "deploy": "gh-pages -d dist -e endterm --add"
   },
   "dependencies": {
     "react": "^18.3.1",
